@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设计师个人网站 - 作品</title>
+    <meta name="description" content="浏览我的设计作品集，包括UI设计、UX设计、品牌设计等多个领域的作品案例。">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="icon" type="image/png" href="image/logo.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="image/潮玩logo设计思路与建议.png" alt="Logo">
+                <span>张悦设计</span>
+            </div>
+            <div class="navbar-links">
+                <a href="index.html">首页</a>
+                <a href="portfolio.html" class="active">作品</a>
+                <a href="resume.html">履历</a>
+                <a href="contact.html">联系</a>
+            </div>
+            <div class="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-content">
+            <div class="hero-text" style="grid-column: 1 / -1; text-align: center;">
+                <h1>我的作品</h1>
+                <p>探索我的设计作品集，展示我在不同领域的设计成果和创意解决方案</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">全部</button>
+                <button class="filter-tab" data-category="ui">UI设计</button>
+                <button class="filter-tab" data-category="ux">UX设计</button>
+                <button class="filter-tab" data-category="brand">品牌设计</button>
+                <button class="filter-tab" data-category="web">网页设计</button>
+            </div>
+
+            <div class="portfolio-preview">
+                <a href="zuopin-1.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="ui">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-1.jpg" alt="金融理财APP" class="image-lazy" data-src="image/zuopin-fengmian-1.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>UI设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>金融理财APP</h4>
+                            <p>为知名金融机构设计的移动端理财应用，包含资产概览、投资组合、交易操作等核心功能。</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="zuopin-2.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="brand">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-2.jpg" alt="科技公司品牌VI" class="image-lazy" data-src="image/zuopin-fengmian-2.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>品牌设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>科技公司品牌VI</h4>
+                            <p>为科技创新企业打造完整的视觉识别系统，包括logo、色彩体系和应用规范。</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="zuopin-3.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="ux">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-3.jpg" alt="电商平台重设计" class="image-lazy" data-src="image/zuopin-fengmian-3.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>UX设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>电商平台重设计</h4>
+                            <p>通过用户研究和可用性测试，优化电商平台的购物流程，提升转化率和用户满意度。</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="zuopin-4.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="web">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-4.jpg" alt="企业官网设计" class="image-lazy" data-src="image/zuopin-fengmian-4.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>网页设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>企业官网设计</h4>
+                            <p>为跨国企业设计的官方网站，展示企业形象和产品服务，支持多语言切换。</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="zuopin-5.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="ui">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-5.jpg" alt="健康管理APP" class="image-lazy" data-src="image/zuopin-fengmian-5.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>UI设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>健康管理APP</h4>
+                            <p>为健康管理平台设计的移动应用，包含运动追踪、饮食记录、健康报告等功能。</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="zuopin-6.html" class="portfolio-item-link">
+                    <div class="portfolio-item animate-on-scroll" data-category="brand">
+                        <div class="portfolio-item-image">
+                            <img src="image/zuopin-fengmian-6.jpg" alt="咖啡品牌设计" class="image-lazy" data-src="image/zuopin-fengmian-6.jpg">
+                            <div class="portfolio-item-overlay">
+                                <span>品牌设计</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item-content">
+                            <h4>咖啡品牌设计</h4>
+                            <p>为精品咖啡店设计的品牌形象，包括logo、包装设计、店面视觉系统。</p>
+                        </div>
+                    </div>
+                </a>
+
+            </div></function></seed:tool_call>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Luna Design</h4>
+                <p>专注于创造美观且实用的数字产品体验，为客户提供专业的设计解决方案。</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>快速链接</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="portfolio.html">作品</a></li>
+                    <li><a href="resume.html">履历</a></li>
+                    <li><a href="contact.html">联系</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>服务</h4>
+                <ul class="footer-links">
+                    <li><a href="#">UI设计</a></li>
+                    <li><a href="#">UX设计</a></li>
+                    <li><a href="#">品牌设计</a></li>
+                    <li><a href="#">设计系统</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>联系方式</h4>
+                <p><i class="fas fa-envelope mr-2"></i> hello@lunadesign.com</p>
+                <p><i class="fas fa-phone mr-2"></i> +86 138 0000 0000</p>
+                <p><i class="fas fa-map-marker-alt mr-2"></i> 上海市浦东新区</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Luna Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

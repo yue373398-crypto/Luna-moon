@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>企业官网设计 - Luna Design</title>
+    <meta name="description" content="为跨国企业设计的官方网站，展示企业形象和产品服务，支持多语言切换。">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="icon" type="image/png" href="image/logo.png">
+    <style>
+        .portfolio-detail {
+            padding: 64px 0;
+        }
+        .portfolio-detail-header {
+            margin-bottom: 48px;
+        }
+        .portfolio-detail-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .portfolio-detail-category {
+            display: inline-block;
+            padding: 8px 20px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            margin-bottom: 24px;
+        }
+        .portfolio-detail-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 48px;
+        }
+        .portfolio-detail-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .portfolio-detail-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+        .portfolio-detail-gallery-item {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .portfolio-detail-gallery-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+        .portfolio-detail-gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .portfolio-detail-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+        .portfolio-detail-image-wrapper {
+            position: sticky;
+            top: 100px;
+        }
+        .portfolio-detail-image-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+        @media (max-width: 968px) {
+            .portfolio-detail-layout {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .portfolio-detail-image-wrapper {
+                position: static;
+            }
+        }
+        .portfolio-detail-content {
+            max-width: 100%;
+        }
+        .portfolio-detail-section {
+            margin-bottom: 40px;
+        }
+        .portfolio-detail-section h3 {
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+        .portfolio-detail-section p {
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+        .portfolio-detail-features {
+            list-style: none;
+            padding: 0;
+        }
+        .portfolio-detail-features li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+        }
+        .portfolio-detail-features li:last-child {
+            border-bottom: none;
+        }
+        .portfolio-detail-features li::before {
+            content: '✓';
+            color: var(--secondary-color);
+            font-weight: bold;
+            margin-right: 12px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .back-link:hover {
+            color: var(--secondary-color);
+        }
+        .back-link i {
+            margin-right: 8px;
+        }
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border-color);
+        }
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            background-color: var(--bg-secondary);
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+        .nav-btn:hover {
+            background: linear-gradient(135deg, rgba(22, 93, 255, 0.1) 0%, rgba(255, 107, 157, 0.1) 100%);
+            color: var(--secondary-color);
+        }
+        .nav-btn.disabled {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+        .nav-btn i {
+            margin: 0 8px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="image/潮玩logo设计思路与建议.png" alt="Logo">
+                <span>Luna Design</span>
+            </div>
+            <div class="navbar-links">
+                <a href="index.html">首页</a>
+                <a href="portfolio.html" class="active">作品</a>
+                <a href="resume.html">履历</a>
+                <a href="contact.html">联系</a>
+            </div>
+            <div class="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="portfolio-detail">
+        <div class="container">
+            <div class="portfolio-detail-header">
+                <a href="portfolio.html" class="back-link"><i class="fas fa-arrow-left"></i> 返回作品集</a>
+                <h1>企业官网设计</h1>
+                <span class="portfolio-detail-category">网页设计</span>
+            </div>
+
+            <div class="portfolio-detail-layout">
+                <div class="portfolio-detail-image-wrapper">
+                    <img src="image/long1.webp" alt="企业官网设计长图">
+                </div>
+                <div class="portfolio-detail-content">
+                    <div class="portfolio-detail-section">
+                        <h3>项目概述</h3>
+                        <p>为跨国企业设计的官方网站，展示企业形象和产品服务，支持多语言切换。采用响应式设计，确保在各种设备上都能提供良好的浏览体验。</p>
+                    </div>
+
+                    <div class="portfolio-detail-section">
+                        <h3>设计亮点</h3>
+                        <ul class="portfolio-detail-features">
+                            <li>响应式布局设计</li>
+                            <li>多语言版本支持</li>
+                            <li>产品展示系统</li>
+                            <li>新闻动态模块</li>
+                            <li>联系表单设计</li>
+                            <li>SEO 优化结构</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-detail-section">
+                        <h3>技术实现</h3>
+                        <p>使用 Figma 进行设计，确保设计稿的一致性和可交付性。与前端团队紧密协作，提供详细的设计标注和规范文档。支持中英文双语切换，满足国际化需求。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="zuopin-3.html" class="nav-btn">
+                    <i class="fas fa-chevron-left"></i>
+                    <span>上一个</span>
+                </a>
+                <a href="zuopin-5.html" class="nav-btn">
+                    <span>下一个</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Luna Design</h4>
+                <p>专注于创造美观且实用的数字产品体验，为客户提供专业的设计解决方案。</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>快速链接</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="portfolio.html">作品</a></li>
+                    <li><a href="resume.html">履历</a></li>
+                    <li><a href="contact.html">联系</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>服务</h4>
+                <ul class="footer-links">
+                    <li><a href="#">UI设计</a></li>
+                    <li><a href="#">UX设计</a></li>
+                    <li><a href="#">品牌设计</a></li>
+                    <li><a href="#">设计系统</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>联系方式</h4>
+                <p><i class="fas fa-envelope mr-2"></i> hello@lunadesign.com</p>
+                <p><i class="fas fa-phone mr-2"></i> +86 138 0000 0000</p>
+                <p><i class="fas fa-map-marker-alt mr-2"></i> 上海市浦东新区</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Luna Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
